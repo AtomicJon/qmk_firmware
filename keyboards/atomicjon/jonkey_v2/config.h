@@ -6,6 +6,11 @@
 // Handedness is stored in EEPROM - set it by flashing with a split-left/split-right target
 #define EE_HANDS
 
+// The trackpad shares the I2C bus used to talk between halves, so only one half may drive it.
+// USB must be connected to the right half.
+#define SPLIT_POINTING_ENABLE
+#define POINTING_DEVICE_RIGHT
+
 // Use on-board LEDs to indicate caps and num lock
 #define LED_PIN_ON_STATE 0
 #define LED_NUM_LOCK_PIN B0
