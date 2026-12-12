@@ -3,9 +3,8 @@
 /**
  * Technically some of this should be in JSON - setting here until I've fully confirmed
  */
-// Switch this depending on the side being built/flashed
-#define MASTER_RIGHT
-// #define MASTER_LEFT
+// Handedness is stored in EEPROM - set it by flashing with a split-left/split-right target
+#define EE_HANDS
 
 // Use on-board LEDs to indicate caps and num lock
 #define LED_PIN_ON_STATE 0

@@ -2,7 +2,6 @@
     "manufacturer": "AtomicJon",
     "keyboard_name": "atomicjon/jonkey_v2",
     "maintainer": "AtomicJon",
-    "development_board": "promicro",
     "diode_direction": "COL2ROW",
     "url": "https://github.com/AtomicJon/jonkey",
     "features": {
